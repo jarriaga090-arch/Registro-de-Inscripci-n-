@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación Exclusiva | Programa IA para el Desarrollo Comercial del Turismo en Nuevo León</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              orange: '#EA580C',
+              amber: '#F59E0B',
+              navy: '#0F172A',
+              blue: '#1E3A8A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-pass, #printable-pass * {
+        visibility: visible;
+      }
+      #printable-pass {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none !important;
+        border: 2px solid #0F172A !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+    .circuit-bg {
+      background-image: radial-gradient(rgba(234, 88, 12, 0.14) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-orange-500 selection:text-white">
+
+  <!-- Barra Institucional Superior -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      <!-- Logos institucionales -->
+      <div class="flex items-center gap-4 sm:gap-6">
+        <div class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-lg bg-[#1E3A8A] flex items-center justify-center text-white font-display font-black text-xs tracking-tighter">
+            CN
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-xs sm:text-sm text-[#1E3A8A] tracking-tight">CANACO</span>
+            <span class="block text-[10px] font-semibold text-slate-500 uppercase tracking-wider">Servytur Monterrey</span>
+          </div>
+        </div>
+
+        <div class="h-7 w-px bg-slate-200"></div>
+
+        <div class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-[#EA580C] to-[#F59E0B] flex items-center justify-center text-white font-display font-black text-xs">
+            NL
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-xs sm:text-sm text-slate-900 tracking-tight">NUEVO LEÓN</span>
+            <span class="block text-[10px] font-bold text-[#EA580C] uppercase tracking-wider">Turismo · SECTURNL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicador de Cupo Limitado en Tiempo Real -->
+      <div class="flex items-center gap-2.5 bg-orange-50 border border-orange-200 px-3.5 py-1.5 rounded-full">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#EA580C]"></span>
+        </span>
+        <span class="text-xs font-bold text-slate-800">
+          Cupo limitado: <span id="header-spots" class="text-[#EA580C] font-extrabold">18</span> de 50 lugares disponibles
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section con Silueta de Montañas y Circuitos -->
+  <section class="relative bg-[#0F172A] text-white overflow-hidden">
+    <div class="absolute inset-0 circuit-bg opacity-40"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#EA580C] rounded-full blur-3xl opacity-20"></div>
+    <div class="absolute bottom-0 left-0 w-80 h-80 bg-[#F59E0B] rounded-full blur-3xl opacity-15"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-24 sm:pt-16 sm:pb-28">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-400/30 text-orange-300 text-xs font-bold uppercase tracking-widest mb-5">
+          <span>Invitación Exclusiva · Sector Turístico</span>
+        </div>
+
+        <h1 class="font-display font-black text-3xl sm:text-5xl leading-tight tracking-tight text-white mb-5">
+          PROGRAMA <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#EA580C] to-[#F59E0B]">IA</span> PARA EL DESARROLLO COMERCIAL DEL TURISMO EN NUEVO LEÓN
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
+          Impulsa tu negocio con habilidades y herramientas digitales de Inteligencia Artificial. Desarrolla habilidades prácticas, automatiza procesos y mejora la promoción y gestión de tu empresa turística.
+        </p>
+
+        <!-- Tarjetas clave del programa -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-xl p-4">
+            <div class="text-orange-400 text-xs font-bold uppercase tracking-wider mb-1">Duración</div>
+            <div class="font-display font-extrabold text-lg text-white">8 Sesiones Prácticas</div>
+            <div class="text-xs text-slate-400 mt-0.5">16 horas totales de capacitación</div>
+          </div>
+
+          <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-xl p-4">
+            <div class="text-orange-400 text-xs font-bold uppercase tracking-wider mb-1">Fechas (Lunes y Martes)</div>
+            <div class="font-display font-extrabold text-sm text-white leading-snug">Enero 11, 12, 18, 19, 25, 26</div>
+            <div class="text-xs text-amber-300 font-semibold mt-0.5">Febrero 1 y 2</div>
+          </div>
+
+          <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-xl p-4">
+            <div class="text-orange-400 text-xs font-bold uppercase tracking-wider mb-1">Sede Presencial</div>
+            <div class="font-display font-extrabold text-sm text-white">Sala de Capacitación</div>
+            <div class="text-xs text-slate-400 mt-0.5">CANACO Monterrey</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Silueta Geométrica de Montañas de Monterrey + Circuitos -->
+    <svg class="w-full h-14 sm:h-20 text-slate-50 block" viewBox="0 0 1440 120" preserveAspectRatio="none">
+      <path fill="#EA580C" fill-opacity="0.28" d="M0,120 L0,85 L180,35 L340,75 L520,20 L710,80 L920,15 L1140,65 L1310,30 L1440,70 L1440,120 Z"></path>
+      <path fill="currentColor" d="M0,120 L0,95 L220,55 L410,90 L610,38 L820,92 L1030,42 L1240,88 L1440,52 L1440,120 Z"></path>
+    </svg>
+  </section>
+
+  <!-- Contenido Principal: Detalles + Formulario de Registro -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 -mt-8 pb-20 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Columna Izquierda: Información del Programa y Cupo -->
+      <aside class="lg:col-span-5 space-y-6">
+        <!-- Banner de Cupo Limitado -->
+        <div class="bg-gradient-to-br from-slate-900 to-[#1E3A8A] text-white rounded-2xl p-6 shadow-xl border border-slate-700">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Convocatoria Cerrada a 50 Empresas</span>
+            <span class="bg-orange-500 text-white text-xs font-black px-2.5 py-0.5 rounded-md">SIN COSTO</span>
+          </div>
+          <h2 class="font-display font-black text-2xl sm:text-3xl text-white mb-2">
+            ¡CUPO LIMITADO A <span class="text-[#F59E0B]">50 MiPyMEs</span> TURÍSTICAS!
+          </h2>
+          <p class="text-sm text-slate-200 mb-5">
+            Dirigido exclusivamente a <strong>Hoteles, Restaurantes, Tour Operadores, Agencias de Viajes y Comercio Turístico</strong> de Nuevo León.
+          </p>
+
+          <!-- Barra de progreso de lugares -->
+          <div class="bg-slate-950/60 rounded-xl p-4 border border-white/10">
+            <div class="flex justify-between text-xs font-bold mb-2">
+              <span class="text-slate-300">Lugares ocupados: <span id="occupied-count" class="text-white">32</span>/50</span>
+              <span class="text-amber-400">Quedan <span id="card-spots">18</span> lugares</span>
+            </div>
+            <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden">
+              <div id="spots-progress" class="bg-gradient-to-r from-[#EA580C] to-[#F59E0B] h-3 rounded-full transition-all duration-500" style="width: 64%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beneficios y Lo que aprenderás -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+          <h3 class="font-display font-extrabold text-lg text-slate-900 mb-4 flex items-center gap-2">
+            <span class="w-2 h-6 bg-[#EA580C] rounded-full"></span>
+            ¿Qué lograrás en este programa?
+          </h3>
+          <ul class="space-y-3.5 text-sm text-slate-600">
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-orange-100 text-[#EA580C] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+              <span><strong>Automatización de atención al cliente:</strong> Respuestas inteligentes para reservaciones, cotizaciones y seguimiento turístico.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-orange-100 text-[#EA580C] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+              <span><strong>Promoción y marketing con IA:</strong> Creación de campañas, copys, itinerarios y contenido visual de alto impacto.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-orange-100 text-[#EA580C] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+              <span><strong>Gestión comercial y operativa:</strong> Optimización de procesos internos, análisis de demanda y mejora de rentabilidad.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-5 h-5 rounded-full bg-orange-100 text-[#EA580C] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+              <span><strong>Constancia oficial:</strong> Reconocimiento respaldado por CANACO Servytur Monterrey y SECTURNL al completar las 8 sesiones.</span>
+            </li>
+          </ul>
+
+          <div class="mt-6 pt-5 border-t border-slate-100">
+            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Calendario Completo (Lunes y Martes)</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">11 Ene</span>
+              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">12 Ene</span>
+              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">18 Ene</span>
+              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">19 Ene</span>
+              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">25 Ene</span>
+              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded-md text-xs font-semibold">26 Ene</span>
+              <span class="px-2.5 py-1 bg-orange-100 text-[#EA580C] rounded-md text-xs font-bold">01 Feb</span>
+              <span class="px-2.5 py-1 bg-orange-100 text-[#EA580C] rounded-md text-xs font-bold">02 Feb</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Columna Derecha: Formulario Interactivo o Pase Digital -->
+      <div class="lg:col-span-7">
+        <!-- CONTENEDOR DEL FORMULARIO -->
+        <div id="registration-container" class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+          <div class="bg-gradient-to-r from-[#EA580C] to-[#F59E0B] px-6 py-5 text-white">
+            <h2 class="font-display font-black text-xl sm:text-2xl">¡ASEGURA TU LUGAR AHORA!</h2>
+            <p class="text-xs sm:text-sm text-orange-50 mt-1">Completa tu registro en menos de 2 minutos para generar tu pase oficial con código QR.</p>
+          </div>
+
+          <form id="event-form" class="p-6 sm:p-8 space-y-6" novalidate>
+            <!-- Sección 1: Datos del Participante -->
+            <div>
+              <div class="flex items-center gap-2 mb-4">
+                <span class="w-6 h-6 rounded-full bg-[#0F172A] text-white text-xs font-bold flex items-center justify-center">1</span>
+                <h3 class="font-display font-bold text-base text-slate-900">Datos del Participante</h3>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="sm:col-span-2">
+                  <label for="fullName" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Nombre Completo *</label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="Ej. Sofía Martínez Garza"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition" />
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Ingresa tu nombre completo.</p>
+                </div>
+
+                <div>
+                  <label for="role" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Puesto / Cargo *</label>
+                  <input type="text" id="role" name="role" required placeholder="Ej. Director General / Gerente Comercial"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition" />
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Ingresa tu puesto o cargo.</p>
+                </div>
+
+                <div>
+                  <label for="phone" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Teléfono / WhatsApp (10 dígitos) *</label>
+                  <input type="tel" id="phone" name="phone" required maxlength="10" placeholder="Ej. 8112345678"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition" />
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Ingresa un número válido a 10 dígitos.</p>
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label for="email" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Correo Electrónico Corporativo o Personal *</label>
+                  <input type="email" id="email" name="email" required placeholder="nombre@tuempresa.com"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition" />
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Ingresa un correo electrónico válido.</p>
+                </div>
+              </div>
+            </div>
+
+            <hr class="border-slate-100" />
+
+            <!-- Sección 2: Información de la MiPyME Turística -->
+            <div>
+              <div class="flex items-center gap-2 mb-4">
+                <span class="w-6 h-6 rounded-full bg-[#0F172A] text-white text-xs font-bold flex items-center justify-center">2</span>
+                <h3 class="font-display font-bold text-base text-slate-900">Información de la MiPyME Turística</h3>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="sm:col-span-2">
+                  <label for="company" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Nombre Comercial de la Empresa *</label>
+                  <input type="text" id="company" name="company" required placeholder="Ej. Hotel Sierra Madre / Expediciones Regias"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition" />
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Ingresa el nombre de tu empresa.</p>
+                </div>
+
+                <div>
+                  <label for="sector" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Giro Turístico *</label>
+                  <select id="sector" name="sector" required
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition">
+                    <option value="">Selecciona tu giro...</option>
+                    <option value="Hotel / Hospedaje">Hotel / Hospedaje</option>
+                    <option value="Restaurante / Gastronomía">Restaurante / Gastronomía</option>
+                    <option value="Tour Operador">Tour Operador</option>
+                    <option value="Agencia de Viajes">Agencia de Viajes</option>
+                    <option value="Comercio Turístico">Comercio Turístico</option>
+                    <option value="Otro servicio turístico">Otro servicio turístico</option>
+                  </select>
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Selecciona un giro turístico.</p>
+                </div>
+
+                <div>
+                  <label for="municipality" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Municipio en Nuevo León *</label>
+                  <select id="municipality" name="municipality" required
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition">
+                    <option value="">Selecciona municipio...</option>
+                    <option value="Monterrey">Monterrey</option>
+                    <option value="San Pedro Garza García">San Pedro Garza García</option>
+                    <option value="Guadalupe">Guadalupe</option>
+                    <option value="San Nicolás de los Garza">San Nicolás de los Garza</option>
+                    <option value="Apodaca">Apodaca</option>
+                    <option value="Santa Catarina">Santa Catarina</option>
+                    <option value="General Escobedo">General Escobedo</option>
+                    <option value="Santiago (Pueblo Mágico)">Santiago (Pueblo Mágico)</option>
+                    <option value="García">García</option>
+                    <option value="Bustamante (Pueblo Mágico)">Bustamante (Pueblo Mágico)</option>
+                    <option value="Linares (Pueblo Mágico)">Linares (Pueblo Mágico)</option>
+                    <option value="General Zaragoza (Pueblo Mágico)">General Zaragoza (Pueblo Mágico)</option>
+                    <option value="General Terán (Pueblo Mágico)">General Terán (Pueblo Mágico)</option>
+                    <option value="Otro municipio de NL">Otro municipio de NL</option>
+                  </select>
+                  <p class="error-msg text-xs text-red-600 mt-1 hidden">Selecciona un municipio.</p>
+                </div>
+
+                <div>
+                  <label for="canacoMember" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">¿Eres socio CANACO Monterrey? *</label>
+                  <select id="canacoMember" name="canacoMember" required
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition">
+                    <option value="Sí, soy socio activo">Sí, soy socio activo</option>
+                    <option value="No, pero me interesa afiliarme">No, pero me interesa afiliarme</option>
+                    <option value="No soy socio">No soy socio</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="aiLevel" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Nivel actual de uso de IA *</label>
+                  <select id="aiLevel" name="aiLevel" required
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#EA580C] focus:border-transparent transition">
+                    <option value="Principiante (Aún no la uso)">Principiante (Aún no la uso)</option>
+                    <option value="Básico (Uso ocasional de ChatGPT/similares)">Básico (Uso ocasional)</option>
+                    <option value="Intermedio (La aplico en marketing o ventas)">Intermedio (La aplico en mi negocio)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <hr class="border-slate-100" />
+
+            <!-- Sección 3: Compromiso de Asistencia -->
+            <div class="bg-orange-50/80 border border-orange-200 rounded-xl p-4">
+              <label class="flex items-start gap-3 cursor-pointer">
+                <input type="checkbox" id="commitment" name="commitment" required
+                  class="mt-1 w-4 h-4 text-[#EA580C] border-slate-300 rounded focus:ring-[#EA580C]" />
+                <span class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  <strong>Confirmo mi compromiso de asistencia</strong> a las 8 sesiones prácticas (16 horas totales) los días <strong>Enero 11, 12, 18, 19, 25, 26 y Febrero 1 y 2</strong> en la Sala de Capacitación de CANACO Monterrey, entendiendo que el cupo está limitado a 50 MiPyMEs turísticas. *
+                </span>
+              </label>
+              <p id="commitment-error" class="text-xs text-red-600 mt-1.5 hidden">Debes aceptar el compromiso de asistencia para asegurar tu lugar.</p>
+            </div>
+
+            <button type="submit"
+              class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-[#EA580C] to-[#D97706] hover:from-[#C2410C] hover:to-[#B45309] text-white font-display font-extrabold text-base tracking-wide shadow-lg shadow-orange-500/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+              <span>ASEGURAR MI LUGAR Y GENERAR PASE</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- CONTENEDOR DEL PASE DIGITAL OFICIAL (Oculto hasta completar registro) -->
+        <div id="pass-container" class="hidden space-y-5">
+          <div id="printable-pass" class="bg-white rounded-2xl shadow-2xl border-2 border-slate-900 overflow-hidden">
+            <!-- Cabecera del pase -->
+            <div class="bg-[#0F172A] text-white px-6 py-5 flex flex-wrap items-center justify-between gap-4 border-b-4 border-[#EA580C]">
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-1">
+                  ✓ Lugar Asegurado · Registro Confirmado
+                </span>
+                <h2 class="font-display font-black text-lg sm:text-xl leading-tight">
+                  PASE OFICIAL DE ACCESO
+                </h2>
+                <p class="text-xs text-slate-300">Programa IA para el Desarrollo Comercial del Turismo en NL</p>
+              </div>
+              <div class="text-right">
+                <div class="text-[10px] uppercase tracking-widest text-slate-400">Folio de Registro</div>
+                <div id="pass-folio" class="font-mono font-extrabold text-base sm:text-lg text-[#F59E0B]">NL-IA-2026-0000</div>
+              </div>
+            </div>
+
+            <!-- Cuerpo del pase -->
+            <div class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
+              <div class="sm:col-span-8 space-y-4">
+                <div>
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Participante</div>
+                  <div id="pass-name" class="font-display font-extrabold text-xl text-slate-900">—</div>
+                  <div id="pass-role" class="text-xs font-medium text-slate-600">—</div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 pt-2 border-t border-slate-100">
+                  <div>
+                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Empresa / MiPyME</div>
+                    <div id="pass-company" class="text-sm font-bold text-slate-800">—</div>
+                  </div>
+                  <div>
+                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Giro y Municipio</div>
+                    <div id="pass-sector" class="text-xs font-semibold text-slate-700">—</div>
+                  </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200 text-xs space-y-1">
+                  <div><strong class="text-slate-900">Sede:</strong> Sala de Capacitación, CANACO Monterrey</div>
+                  <div><strong class="text-slate-900">Sesiones:</strong> Ene 11, 12, 18, 19, 25, 26 | Feb 1 y 2</div>
+                </div>
+              </div>
+
+              <!-- Código QR Dinámico -->
+              <div class="sm:col-span-4 flex flex-col items-center justify-center bg-slate-50 p-4 rounded-xl border border-slate-200">
+                <img id="pass-qr" src="" alt="Código QR de Acceso" class="w-36 h-36 rounded-lg bg-white p-1.5 border border-slate-200 shadow-sm" />
+                <span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider mt-2 text-center">Presenta este QR en recepción</span>
+              </div>
+            </div>
+
+            <div class="bg-slate-100 px-6 py-3 text-[11px] text-slate-500 flex flex-wrap justify-between gap-2 border-t border-slate-200">
+              <span>CANACO Servytur Monterrey · SECTURNL</span>
+              <span>Cupo Limitado 50 MiPyMEs Turísticas</span>
+            </div>
+          </div>
+
+          <!-- Botones de Acción Post-Registro -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 no-print">
+            <button type="button" onclick="window.print()"
+              class="py-3 px-4 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white text-xs font-bold flex items-center justify-center gap-2 shadow transition">
+              <span>🖨️ Imprimir / Guardar PDF</span>
+            </button>
+            <button type="button" onclick="downloadICS()"
+              class="py-3 px-4 rounded-xl bg-[#EA580C] hover:bg-[#C2410C] text-white text-xs font-bold flex items-center justify-center gap-2 shadow transition">
+              <span>📅 Agregar al Calendario (.ics)</span>
+            </button>
+            <button type="button" onclick="copyFolio()"
+              class="py-3 px-4 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 text-xs font-bold flex items-center justify-center gap-2 transition">
+              <span id="copy-btn-text">📋 Copiar Folio</span>
+            </button>
+          </div>
+
+          <div class="text-center no-print">
+            <button type="button" onclick="resetForm()" class="text-xs font-semibold text-slate-500 hover:text-[#EA580C] underline">
+              Registrar a otro participante de mi empresa
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de Página Oficial con Créditos Exactos y Acceso a Panel de Organizador -->
+  <footer class="bg-[#0F172A] text-slate-400 border-t border-slate-800 py-8 px-4 sm:px-6 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left space-y-1">
+        <p class="text-slate-200 font-semibold">
+          Dirección y Supervisión: Lic. Ángel Eduardo Treviño Treviño | Diseño y Elaboración: Ing. Víctor Emanuel Cervantes Flores
+        </p>
+        <p class="text-slate-400">
+          Dirección de Competitividad e Innovación Turística, SECTURNL · CANACO Servytur Monterrey.
+        </p>
+      </div>
+      <button type="button" onclick="toggleAdminModal()"
+        class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold border border-slate-700 transition shrink-0">
+        ⚙️ Panel de Organizador (<span id="admin-count">0</span>)
+      </button>
+    </div>
+  </footer>
+
+  <!-- Modal Panel de Organizador -->
+  <div id="admin-modal" class="fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 bg-[#0F172A] text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-bold text-lg">Panel de Control · Registros Confirmados</h3>
+          <p class="text-xs text-slate-300">Programa IA para el Desarrollo Comercial del Turismo en Nuevo León</p>
+        </div>
+        <button type="button" onclick="toggleAdminModal()" class="text-slate-400 hover:text-white text-xl font-bold px-2">✕</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto flex-1">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div class="text-sm font-semibold text-slate-700">
+            Total registrados en esta sesión/navegador: <span id="modal-total" class="text-[#EA580C] font-bold">0</span>
+          </div>
+          <button type="button" onclick="exportCSV()"
+            class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow transition">
+            ⬇️ Exportar Base de Datos (.CSV)
+          </button>
+        </div>
+
+        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                <th class="p-3 font-bold">Folio</th>
+                <th class="p-3 font-bold">Participante</th>
+                <th class="p-3 font-bold">Empresa</th>
+                <th class="p-3 font-bold">Giro</th>
+                <th class="p-3 font-bold">Municipio</th>
+                <th class="p-3 font-bold">Teléfono</th>
+              </tr>
+            </thead>
+            <tbody id="admin-table-body" class="divide-y divide-slate-100">
+              <tr>
+                <td colspan="6" class="p-6 text-center text-slate-400">Aún no hay registros capturados en este navegador.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TOTAL_CAPACITY = 50;
+    const BASE_OCCUPIED = 32;
+    let registrations = JSON.parse(localStorage.getItem('secturnl_ia_registrations') || '[]');
+    let currentFolio = '';
+
+    function updateSpotsUI() {
+      const occupied = Math.min(TOTAL_CAPACITY, BASE_OCCUPIED + registrations.length);
+      const available = Math.max(0, TOTAL_CAPACITY - occupied);
+      const pct = Math.round((occupied / TOTAL_CAPACITY) * 100);
+
+      document.getElementById('header-spots').textContent = available;
+      document.getElementById('card-spots').textContent = available;
+      document.getElementById('occupied-count').textContent = occupied;
+      document.getElementById('spots-progress').style.width = pct + '%';
+      document.getElementById('admin-count').textContent = registrations.length;
+      document.getElementById('modal-total').textContent = registrations.length;
+      renderAdminTable();
+    }
+
+    function renderAdminTable() {
+      const tbody = document.getElementById('admin-table-body');
+      if (registrations.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" class="p-6 text-center text-slate-400">Aún no hay registros capturados en este navegador.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = registrations.map(r => `
+        <tr class="hover:bg-slate-50">
+          <td class="p-3 font-mono font-bold text-[#EA580C]">${r.folio}</td>
+          <td class="p-3 font-semibold text-slate-900">${r.fullName}<br><span class="text-[10px] text-slate-500">${r.email}</span></td>
+          <td class="p-3 text-slate-700">${r.company}</td>
+          <td class="p-3 text-slate-600">${r.sector}</td>
+          <td class="p-3 text-slate-600">${r.municipality}</td>
+          <td class="p-3 font-mono text-slate-700">${r.phone}</td>
+        </tr>
+      `).join('');
+    }
+
+    // Solo números en teléfono
+    document.getElementById('phone').addEventListener('input', function(e) {
+      this.value = this.value.replace(/\D/g, '').slice(0, 10);
+    });
+
+    document.getElementById('event-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      let isValid = true;
+
+      const fields = ['fullName', 'role', 'phone', 'email', 'company', 'sector', 'municipality'];
+      fields.forEach(id => {
+        const el = document.getElementById(id);
+        const err = el.parentElement.querySelector('.error-msg');
+        let fieldValid = el.value.trim() !== '';
+        if (id === 'phone' && !/^\d{10}$/.test(el.value.trim())) fieldValid = false;
+        if (id === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim())) fieldValid = false;
+
+        if (!fieldValid) {
+          el.classList.add('border-red-500');
+          if (err) err.classList.remove('hidden');
+          isValid = false;
+        } else {
+          el.classList.remove('border-red-500');
+          if (err) err.classList.add('hidden');
+        }
+      });
+
+      const commitment = document.getElementById('commitment');
+      const commitmentErr = document.getElementById('commitment-error');
+      if (!commitment.checked) {
+        commitmentErr.classList.remove('hidden');
+        isValid = false;
+      } else {
+        commitmentErr.classList.add('hidden');
+      }
+
+      if (!isValid) return;
+
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      currentFolio = `NL-IA-2026-${randomNum}`;
+
+      const record = {
+        folio: currentFolio,
+        fullName: document.getElementById('fullName').value.trim(),
+        role: document.getElementById('role').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        company: document.getElementById('company').value.trim(),
+        sector: document.getElementById('sector').value,
+        municipality: document.getElementById('municipality').value,
+        canacoMember: document.getElementById('canacoMember').value,
+        aiLevel: document.getElementById('aiLevel').value,
+        timestamp: new Date().toISOString()
+      };
+
+      registrations.unshift(record);
+      localStorage.setItem('secturnl_ia_registrations', JSON.stringify(registrations));
+      updateSpotsUI();
+
+      // Rellenar pase oficial
+      document.getElementById('pass-folio').textContent = record.folio;
+      document.getElementById('pass-name').textContent = record.fullName;
+      document.getElementById('pass-role').textContent = record.role;
+      document.getElementById('pass-company').textContent = record.company;
+      document.getElementById('pass-sector').textContent = `${record.sector} · ${record.municipality}`;
+
+      const qrData = encodeURIComponent(`FOLIO:${record.folio}|NOMBRE:${record.fullName}|EMPRESA:${record.company}|EVENTO:PROGRAMA-IA-TURISMO-NL`);
+      document.getElementById('pass-qr').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${qrData}`;
+
+      document.getElementById('registration-container').classList.add('hidden');
+      document.getElementById('pass-container').classList.remove('hidden');
+      document.getElementById('pass-container').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    function resetForm() {
+      document.getElementById('event-form').reset();
+      document.getElementById('pass-container').classList.add('hidden');
+      document.getElementById('registration-container').classList.remove('hidden');
+    }
+
+    function copyFolio() {
+      navigator.clipboard.writeText(currentFolio);
+      const btnText = document.getElementById('copy-btn-text');
+      btnText.textContent = '✓ ¡Folio Copiado!';
+      setTimeout(() => { btnText.textContent = '📋 Copiar Folio'; }, 2000);
+    }
+
+    function downloadICS() {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//CANACO Monterrey & SECTURNL//Programa IA Turismo NL//ES',
+        'BEGIN:VEVENT',
+        'SUMMARY:Programa IA para el Desarrollo Comercial del Turismo en Nuevo León (Sesión 1)',
+        'DTSTART:20260111T090000',
+        'DTEND:20260111T110000',
+        'LOCATION:Sala de Capacitación, CANACO Monterrey',
+        'DESCRIPTION:8 Sesiones Prácticas (Enero 11, 12, 18, 19, 25, 26 | Febrero 1 y 2). Folio: ' + currentFolio,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'Programa_IA_Turismo_NL.ics';
+      link.click();
+    }
+
+    function toggleAdminModal() {
+      document.getElementById('admin-modal').classList.toggle('hidden');
+    }
+
+    function exportCSV() {
+      if (registrations.length === 0) {
+        alert('Aún no hay registros para exportar.');
+        return;
+      }
+      const headers = ['Folio', 'Nombre', 'Puesto', 'Telefono', 'Correo', 'Empresa', 'Giro', 'Municipio', 'Socio CANACO', 'Nivel IA', 'Fecha Registro'];
+      const rows = registrations.map(r => [
+        r.folio, r.fullName, r.role, r.phone, r.email, r.company, r.sector, r.municipality, r.canacoMember, r.aiLevel, r.timestamp
+      ].map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
+
+      const csv = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'Registros_Programa_IA_Turismo_NL.csv';
+      link.click();
+    }
+
+    updateSpotsUI();
+  </script>
+</body>
+</html>

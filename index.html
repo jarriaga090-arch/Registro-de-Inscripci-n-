@@ -59,7 +59,6 @@
   <!-- Barra Institucional Superior -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
-      <!-- Logos institucionales -->
       <div class="flex items-center gap-4 sm:gap-6">
         <div class="flex items-center gap-2">
           <div class="w-9 h-9 rounded-lg bg-[#1E3A8A] flex items-center justify-center text-white font-display font-black text-xs tracking-tighter">
@@ -84,20 +83,20 @@
         </div>
       </div>
 
-      <!-- Indicador de Cupo Limitado en Tiempo Real -->
+      <!-- Indicador de Cupo Limitado Sincronizado -->
       <div class="flex items-center gap-2.5 bg-orange-50 border border-orange-200 px-3.5 py-1.5 rounded-full">
         <span class="relative flex h-2.5 w-2.5">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#EA580C]"></span>
         </span>
         <span class="text-xs font-bold text-slate-800">
-          Cupo limitado: <span id="header-spots" class="text-[#EA580C] font-extrabold">18</span> de 50 lugares disponibles
+          Cupo limitado: <span id="header-spots" class="text-[#EA580C] font-extrabold">--</span> de 50 lugares disponibles
         </span>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section con Silueta de Montañas y Circuitos -->
+  <!-- Hero Section -->
   <section class="relative bg-[#0F172A] text-white overflow-hidden">
     <div class="absolute inset-0 circuit-bg opacity-40"></div>
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#EA580C] rounded-full blur-3xl opacity-20"></div>
@@ -117,7 +116,6 @@
           Impulsa tu negocio con habilidades y herramientas digitales de Inteligencia Artificial. Desarrolla habilidades prácticas, automatiza procesos y mejora la promoción y gestión de tu empresa turística.
         </p>
 
-        <!-- Tarjetas clave del programa -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-xl p-4">
             <div class="text-orange-400 text-xs font-bold uppercase tracking-wider mb-1">Duración</div>
@@ -140,20 +138,19 @@
       </div>
     </div>
 
-    <!-- Silueta Geométrica de Montañas de Monterrey + Circuitos -->
+    <!-- Silueta Geométrica de Montañas de Monterrey -->
     <svg class="w-full h-14 sm:h-20 text-slate-50 block" viewBox="0 0 1440 120" preserveAspectRatio="none">
       <path fill="#EA580C" fill-opacity="0.28" d="M0,120 L0,85 L180,35 L340,75 L520,20 L710,80 L920,15 L1140,65 L1310,30 L1440,70 L1440,120 Z"></path>
       <path fill="currentColor" d="M0,120 L0,95 L220,55 L410,90 L610,38 L820,92 L1030,42 L1240,88 L1440,52 L1440,120 Z"></path>
     </svg>
   </section>
 
-  <!-- Contenido Principal: Detalles + Formulario de Registro -->
+  <!-- Contenido Principal -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 -mt-8 pb-20 relative z-10">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-      <!-- Columna Izquierda: Información del Programa y Cupo -->
+      <!-- Columna Izquierda -->
       <aside class="lg:col-span-5 space-y-6">
-        <!-- Banner de Cupo Limitado -->
         <div class="bg-gradient-to-br from-slate-900 to-[#1E3A8A] text-white rounded-2xl p-6 shadow-xl border border-slate-700">
           <div class="flex items-center justify-between mb-3">
             <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Convocatoria Cerrada a 50 Empresas</span>
@@ -166,19 +163,17 @@
             Dirigido exclusivamente a <strong>Hoteles, Restaurantes, Tour Operadores, Agencias de Viajes y Comercio Turístico</strong> de Nuevo León.
           </p>
 
-          <!-- Barra de progreso de lugares -->
           <div class="bg-slate-950/60 rounded-xl p-4 border border-white/10">
             <div class="flex justify-between text-xs font-bold mb-2">
-              <span class="text-slate-300">Lugares ocupados: <span id="occupied-count" class="text-white">32</span>/50</span>
-              <span class="text-amber-400">Quedan <span id="card-spots">18</span> lugares</span>
+              <span class="text-slate-300">Lugares ocupados: <span id="occupied-count" class="text-white">--</span>/50</span>
+              <span class="text-amber-400">Quedan <span id="card-spots">--</span> lugares</span>
             </div>
             <div class="w-full bg-slate-800 rounded-full h-3 overflow-hidden">
-              <div id="spots-progress" class="bg-gradient-to-r from-[#EA580C] to-[#F59E0B] h-3 rounded-full transition-all duration-500" style="width: 64%;"></div>
+              <div id="spots-progress" class="bg-gradient-to-r from-[#EA580C] to-[#F59E0B] h-3 rounded-full transition-all duration-500" style="width: 10%;"></div>
             </div>
           </div>
         </div>
 
-        <!-- Beneficios y Lo que aprenderás -->
         <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
           <h3 class="font-display font-extrabold text-lg text-slate-900 mb-4 flex items-center gap-2">
             <span class="w-2 h-6 bg-[#EA580C] rounded-full"></span>
@@ -219,17 +214,16 @@
         </div>
       </aside>
 
-      <!-- Columna Derecha: Formulario Interactivo o Pase Digital -->
+      <!-- Columna Derecha: Formulario o Pase Digital -->
       <div class="lg:col-span-7">
-        <!-- CONTENEDOR DEL FORMULARIO -->
         <div id="registration-container" class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
           <div class="bg-gradient-to-r from-[#EA580C] to-[#F59E0B] px-6 py-5 text-white">
             <h2 class="font-display font-black text-xl sm:text-2xl">¡ASEGURA TU LUGAR AHORA!</h2>
-            <p class="text-xs sm:text-sm text-orange-50 mt-1">Completa tu registro en menos de 2 minutos para generar tu pase oficial con código QR.</p>
+            <p class="text-xs sm:text-sm text-orange-50 mt-1">Completa tu registro para generar tu pase oficial con código QR y recibirlo en tu correo.</p>
           </div>
 
           <form id="event-form" class="p-6 sm:p-8 space-y-6" novalidate>
-            <!-- Sección 1: Datos del Participante -->
+            <!-- Sección 1 -->
             <div>
               <div class="flex items-center gap-2 mb-4">
                 <span class="w-6 h-6 rounded-full bg-[#0F172A] text-white text-xs font-bold flex items-center justify-center">1</span>
@@ -269,7 +263,7 @@
 
             <hr class="border-slate-100" />
 
-            <!-- Sección 2: Información de la MiPyME Turística -->
+            <!-- Sección 2 -->
             <div>
               <div class="flex items-center gap-2 mb-4">
                 <span class="w-6 h-6 rounded-full bg-[#0F172A] text-white text-xs font-bold flex items-center justify-center">2</span>
@@ -346,7 +340,7 @@
 
             <hr class="border-slate-100" />
 
-            <!-- Sección 3: Compromiso de Asistencia -->
+            <!-- Sección 3 -->
             <div class="bg-orange-50/80 border border-orange-200 rounded-xl p-4">
               <label class="flex items-start gap-3 cursor-pointer">
                 <input type="checkbox" id="commitment" name="commitment" required
@@ -358,24 +352,25 @@
               <p id="commitment-error" class="text-xs text-red-600 mt-1.5 hidden">Debes aceptar el compromiso de asistencia para asegurar tu lugar.</p>
             </div>
 
-            <button type="submit"
-              class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-[#EA580C] to-[#D97706] hover:from-[#C2410C] hover:to-[#B45309] text-white font-display font-extrabold text-base tracking-wide shadow-lg shadow-orange-500/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
-              <span>ASEGURAR MI LUGAR Y GENERAR PASE</span>
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div id="server-alert" class="hidden p-4 rounded-xl bg-red-50 border border-red-200 text-xs text-red-700 font-semibold"></div>
+
+            <button type="submit" id="submit-btn"
+              class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-[#EA580C] to-[#D97706] hover:from-[#C2410C] hover:to-[#B45309] disabled:opacity-60 text-white font-display font-extrabold text-base tracking-wide shadow-lg shadow-orange-500/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+              <span id="submit-btn-text">ASEGURAR MI LUGAR Y GENERAR PASE</span>
+              <svg id="submit-btn-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </button>
           </form>
         </div>
 
-        <!-- CONTENEDOR DEL PASE DIGITAL OFICIAL (Oculto hasta completar registro) -->
+        <!-- PASE DIGITAL OFICIAL -->
         <div id="pass-container" class="hidden space-y-5">
           <div id="printable-pass" class="bg-white rounded-2xl shadow-2xl border-2 border-slate-900 overflow-hidden">
-            <!-- Cabecera del pase -->
             <div class="bg-[#0F172A] text-white px-6 py-5 flex flex-wrap items-center justify-between gap-4 border-b-4 border-[#EA580C]">
               <div>
                 <span class="inline-block px-2.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-1">
-                  ✓ Lugar Asegurado · Registro Confirmado
+                  ✓ Lugar Asegurado · Correo Enviado
                 </span>
                 <h2 class="font-display font-black text-lg sm:text-xl leading-tight">
                   PASE OFICIAL DE ACCESO
@@ -383,12 +378,11 @@
                 <p class="text-xs text-slate-300">Programa IA para el Desarrollo Comercial del Turismo en NL</p>
               </div>
               <div class="text-right">
-                <div class="text-[10px] uppercase tracking-widest text-slate-400">Folio de Registro</div>
-                <div id="pass-folio" class="font-mono font-extrabold text-base sm:text-lg text-[#F59E0B]">NL-IA-2026-0000</div>
+                <div class="text-[10px] uppercase tracking-widest text-slate-400">Folio Oficial</div>
+                <div id="pass-folio" class="font-mono font-extrabold text-base sm:text-lg text-[#F59E0B]">NL-IA-2026-0001</div>
               </div>
             </div>
 
-            <!-- Cuerpo del pase -->
             <div class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
               <div class="sm:col-span-8 space-y-4">
                 <div>
@@ -411,10 +405,10 @@
                 <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200 text-xs space-y-1">
                   <div><strong class="text-slate-900">Sede:</strong> Sala de Capacitación, CANACO Monterrey</div>
                   <div><strong class="text-slate-900">Sesiones:</strong> Ene 11, 12, 18, 19, 25, 26 | Feb 1 y 2</div>
+                  <div class="text-emerald-700 font-semibold pt-1">✉️ Copia enviada a: <span id="pass-email">—</span></div>
                 </div>
               </div>
 
-              <!-- Código QR Dinámico -->
               <div class="sm:col-span-4 flex flex-col items-center justify-center bg-slate-50 p-4 rounded-xl border border-slate-200">
                 <img id="pass-qr" src="" alt="Código QR de Acceso" class="w-36 h-36 rounded-lg bg-white p-1.5 border border-slate-200 shadow-sm" />
                 <span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider mt-2 text-center">Presenta este QR en recepción</span>
@@ -427,7 +421,6 @@
             </div>
           </div>
 
-          <!-- Botones de Acción Post-Registro -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 no-print">
             <button type="button" onclick="window.print()"
               class="py-3 px-4 rounded-xl bg-[#0F172A] hover:bg-slate-800 text-white text-xs font-bold flex items-center justify-center gap-2 shadow transition">
@@ -453,7 +446,7 @@
     </div>
   </main>
 
-  <!-- Pie de Página Oficial con Créditos Exactos y Acceso a Panel de Organizador -->
+  <!-- Pie de Página Oficial -->
   <footer class="bg-[#0F172A] text-slate-400 border-t border-slate-800 py-8 px-4 sm:px-6 text-xs">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="text-center sm:text-left space-y-1">
@@ -464,104 +457,51 @@
           Dirección de Competitividad e Innovación Turística, SECTURNL · CANACO Servytur Monterrey.
         </p>
       </div>
-      <button type="button" onclick="toggleAdminModal()"
-        class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold border border-slate-700 transition shrink-0">
-        ⚙️ Panel de Organizador (<span id="admin-count">0</span>)
-      </button>
     </div>
   </footer>
 
-  <!-- Modal Panel de Organizador -->
-  <div id="admin-modal" class="fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
-      <div class="px-6 py-4 bg-[#0F172A] text-white flex items-center justify-between">
-        <div>
-          <h3 class="font-display font-bold text-lg">Panel de Control · Registros Confirmados</h3>
-          <p class="text-xs text-slate-300">Programa IA para el Desarrollo Comercial del Turismo en Nuevo León</p>
-        </div>
-        <button type="button" onclick="toggleAdminModal()" class="text-slate-400 hover:text-white text-xl font-bold px-2">✕</button>
-      </div>
-
-      <div class="p-6 overflow-y-auto flex-1">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-          <div class="text-sm font-semibold text-slate-700">
-            Total registrados en esta sesión/navegador: <span id="modal-total" class="text-[#EA580C] font-bold">0</span>
-          </div>
-          <button type="button" onclick="exportCSV()"
-            class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow transition">
-            ⬇️ Exportar Base de Datos (.CSV)
-          </button>
-        </div>
-
-        <div class="overflow-x-auto border border-slate-200 rounded-xl">
-          <table class="w-full text-left border-collapse text-xs">
-            <thead>
-              <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
-                <th class="p-3 font-bold">Folio</th>
-                <th class="p-3 font-bold">Participante</th>
-                <th class="p-3 font-bold">Empresa</th>
-                <th class="p-3 font-bold">Giro</th>
-                <th class="p-3 font-bold">Municipio</th>
-                <th class="p-3 font-bold">Teléfono</th>
-              </tr>
-            </thead>
-            <tbody id="admin-table-body" class="divide-y divide-slate-100">
-              <tr>
-                <td colspan="6" class="p-6 text-center text-slate-400">Aún no hay registros capturados en este navegador.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzXqVjRvBkI-zfrb2kyxSp0cEAEHZ0sTXBWk6xhBG1ZlBcnN9n-uwk3OnVXttRCViwS/exec';
     const TOTAL_CAPACITY = 50;
-    const BASE_OCCUPIED = 32;
-    let registrations = JSON.parse(localStorage.getItem('secturnl_ia_registrations') || '[]');
     let currentFolio = '';
 
-    function updateSpotsUI() {
-      const occupied = Math.min(TOTAL_CAPACITY, BASE_OCCUPIED + registrations.length);
-      const available = Math.max(0, TOTAL_CAPACITY - occupied);
-      const pct = Math.round((occupied / TOTAL_CAPACITY) * 100);
-
+    function renderSpots(available, registered, capacity = TOTAL_CAPACITY) {
+      const pct = Math.min(100, Math.round((registered / capacity) * 100));
       document.getElementById('header-spots').textContent = available;
       document.getElementById('card-spots').textContent = available;
-      document.getElementById('occupied-count').textContent = occupied;
+      document.getElementById('occupied-count').textContent = registered;
       document.getElementById('spots-progress').style.width = pct + '%';
-      document.getElementById('admin-count').textContent = registrations.length;
-      document.getElementById('modal-total').textContent = registrations.length;
-      renderAdminTable();
+
+      if (available <= 0) {
+        const btn = document.getElementById('submit-btn');
+        btn.disabled = true;
+        document.getElementById('submit-btn-text').textContent = 'CUPO AGOTADO (50/50 LUGARES)';
+      }
     }
 
-    function renderAdminTable() {
-      const tbody = document.getElementById('admin-table-body');
-      if (registrations.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="6" class="p-6 text-center text-slate-400">Aún no hay registros capturados en este navegador.</td></tr>';
-        return;
+    // Sincronizar cupo real desde Google Sheets al abrir la página
+    async function syncRealSpots() {
+      try {
+        const res = await fetch(SCRIPT_URL);
+        const data = await res.json();
+        if (data.status === 'success') {
+          renderSpots(data.available, data.registered, data.capacity || TOTAL_CAPACITY);
+        }
+      } catch (e) {
+        renderSpots(50, 0, TOTAL_CAPACITY);
       }
-      tbody.innerHTML = registrations.map(r => `
-        <tr class="hover:bg-slate-50">
-          <td class="p-3 font-mono font-bold text-[#EA580C]">${r.folio}</td>
-          <td class="p-3 font-semibold text-slate-900">${r.fullName}<br><span class="text-[10px] text-slate-500">${r.email}</span></td>
-          <td class="p-3 text-slate-700">${r.company}</td>
-          <td class="p-3 text-slate-600">${r.sector}</td>
-          <td class="p-3 text-slate-600">${r.municipality}</td>
-          <td class="p-3 font-mono text-slate-700">${r.phone}</td>
-        </tr>
-      `).join('');
     }
 
     // Solo números en teléfono
-    document.getElementById('phone').addEventListener('input', function(e) {
+    document.getElementById('phone').addEventListener('input', function() {
       this.value = this.value.replace(/\D/g, '').slice(0, 10);
     });
 
-    document.getElementById('event-form').addEventListener('submit', function(e) {
+    document.getElementById('event-form').addEventListener('submit', async function(e) {
       e.preventDefault();
       let isValid = true;
+      const serverAlert = document.getElementById('server-alert');
+      serverAlert.classList.add('hidden');
 
       const fields = ['fullName', 'role', 'phone', 'email', 'company', 'sector', 'municipality'];
       fields.forEach(id => {
@@ -592,11 +532,7 @@
 
       if (!isValid) return;
 
-      const randomNum = Math.floor(1000 + Math.random() * 9000);
-      currentFolio = `NL-IA-2026-${randomNum}`;
-
       const record = {
-        folio: currentFolio,
         fullName: document.getElementById('fullName').value.trim(),
         role: document.getElementById('role').value.trim(),
         phone: document.getElementById('phone').value.trim(),
@@ -605,27 +541,58 @@
         sector: document.getElementById('sector').value,
         municipality: document.getElementById('municipality').value,
         canacoMember: document.getElementById('canacoMember').value,
-        aiLevel: document.getElementById('aiLevel').value,
-        timestamp: new Date().toISOString()
+        aiLevel: document.getElementById('aiLevel').value
       };
 
-      registrations.unshift(record);
-      localStorage.setItem('secturnl_ia_registrations', JSON.stringify(registrations));
-      updateSpotsUI();
+      const submitBtn = document.getElementById('submit-btn');
+      const submitBtnText = document.getElementById('submit-btn-text');
+      submitBtn.disabled = true;
+      submitBtnText.textContent = 'GUARDANDO REGISTRO Y ENVIANDO CORREO...';
 
-      // Rellenar pase oficial
-      document.getElementById('pass-folio').textContent = record.folio;
-      document.getElementById('pass-name').textContent = record.fullName;
-      document.getElementById('pass-role').textContent = record.role;
-      document.getElementById('pass-company').textContent = record.company;
-      document.getElementById('pass-sector').textContent = `${record.sector} · ${record.municipality}`;
+      try {
+        const response = await fetch(SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(record)
+        });
+        const result = await response.json();
 
-      const qrData = encodeURIComponent(`FOLIO:${record.folio}|NOMBRE:${record.fullName}|EMPRESA:${record.company}|EVENTO:PROGRAMA-IA-TURISMO-NL`);
-      document.getElementById('pass-qr').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${qrData}`;
+        if (result.status === 'full') {
+          serverAlert.textContent = result.message || 'El cupo límite de 50 MiPyMEs se ha completado.';
+          serverAlert.classList.remove('hidden');
+          renderSpots(0, TOTAL_CAPACITY, TOTAL_CAPACITY);
+          return;
+        }
 
-      document.getElementById('registration-container').classList.add('hidden');
-      document.getElementById('pass-container').classList.remove('hidden');
-      document.getElementById('pass-container').scrollIntoView({ behavior: 'smooth' });
+        if (result.status === 'success') {
+          currentFolio = result.folio;
+          const occupiedNow = TOTAL_CAPACITY - result.available;
+          renderSpots(result.available, occupiedNow, TOTAL_CAPACITY);
+
+          // Mostrar pase oficial
+          document.getElementById('pass-folio').textContent = currentFolio;
+          document.getElementById('pass-name').textContent = record.fullName;
+          document.getElementById('pass-role').textContent = record.role;
+          document.getElementById('pass-company').textContent = record.company;
+          document.getElementById('pass-sector').textContent = `${record.sector} · ${record.municipality}`;
+          document.getElementById('pass-email').textContent = record.email;
+
+          const qrData = encodeURIComponent(`FOLIO:${currentFolio}|NOMBRE:${record.fullName}|EMPRESA:${record.company}|EVENTO:PROGRAMA-IA-TURISMO-NL`);
+          document.getElementById('pass-qr').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${qrData}`;
+
+          document.getElementById('registration-container').classList.add('hidden');
+          document.getElementById('pass-container').classList.remove('hidden');
+          document.getElementById('pass-container').scrollIntoView({ behavior: 'smooth' });
+        } else {
+          throw new Error(result.message || 'Error inesperado en el servidor.');
+        }
+      } catch (error) {
+        serverAlert.textContent = 'No se pudo completar el registro: ' + error.message + '. Verifica tu conexión e intenta de nuevo.';
+        serverAlert.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtnText.textContent = 'ASEGURAR MI LUGAR Y GENERAR PASE';
+      }
     });
 
     function resetForm() {
@@ -663,29 +630,7 @@
       link.click();
     }
 
-    function toggleAdminModal() {
-      document.getElementById('admin-modal').classList.toggle('hidden');
-    }
-
-    function exportCSV() {
-      if (registrations.length === 0) {
-        alert('Aún no hay registros para exportar.');
-        return;
-      }
-      const headers = ['Folio', 'Nombre', 'Puesto', 'Telefono', 'Correo', 'Empresa', 'Giro', 'Municipio', 'Socio CANACO', 'Nivel IA', 'Fecha Registro'];
-      const rows = registrations.map(r => [
-        r.folio, r.fullName, r.role, r.phone, r.email, r.company, r.sector, r.municipality, r.canacoMember, r.aiLevel, r.timestamp
-      ].map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
-
-      const csv = '\uFEFF' + [headers.join(','), ...rows].join('\n');
-      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(blob);
-      link.download = 'Registros_Programa_IA_Turismo_NL.csv';
-      link.click();
-    }
-
-    updateSpotsUI();
+    syncRealSpots();
   </script>
 </body>
 </html>
